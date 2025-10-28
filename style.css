@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&display=swap');
+
+:root {
+  --cor-principal: #9dbff9;
+  --cor-secundaria: #00b3ff;
+  --cor-destaque: #C92BFC;
+  --cor-fundo: #0b0f1a;
+  --cor-card: #131a28;
+  --branco: #ffffff;
+}
+
+body {
+  font-family: 'Chakra Petch', sans-serif;
+  background-color: var(--cor-fundo);
+  color: var(--cor-principal);
+  line-height: 1.6;
+}
+
+/* Cabeçalho */
+header {
+  border-bottom: 1px solid var(--cor-secundaria);
+  padding-bottom: 2rem;
+}
+
+header img {
+  border: 3px solid var(--cor-destaque);
+  box-shadow: 0 0 20px var(--cor-destaque);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+header img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 40px var(--cor-destaque);
+}
+
+h1, h2, h5 {
+  color: var(--cor-secundaria);
+  font-weight: 700;
+  text-shadow: 0 0 10px rgba(0, 179, 255, 0.4);
+}
+
+.lead {
+  color: var(--cor-destaque);
+  font-weight: 600;
+}
+
+/* Botões e links */
+a, .btn-outline-light {
+  color: var(--cor-destaque);
+  transition: 0.3s ease;
+}
+
+a:hover, .btn-outline-light:hover {
+  color: var(--branco);
+  text-shadow: 0 0 10px var(--cor-destaque);
+  transform: scale(1.05);
+}
+
+/* Cards dos projetos */
+.card {
+  background-color: var(--cor-card);
+  border: 1px solid var(--cor-secundaria);
+  box-shadow: 0 0 15px rgba(0, 179, 255, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px var(--cor-destaque);
+}
+
+.card-title {
+  color: var(--cor-secundaria);
+  font-weight: 600;
+}
+
+.card-text {
+  color: var(--cor-principal);
+}
+
+/* Modais */
+.modal-content {
+  background-color: var(--cor-card);
+  border: 1px solid var(--cor-destaque);
+  box-shadow: 0 0 25px rgba(201, 43, 252, 0.3);
+}
+
+/* Footer */
+footer {
+  border-top: 1px solid var(--cor-secundaria);
+  color: var(--cor-principal);
+}
+
+footer a {
+  color: var(--cor-destaque);
+}
+
+footer a:hover {
+  color: var(--branco);
+  text-shadow: 0 0 10px var(--cor-destaque);
+}
+
+footer p {
+  color: #7c8fa8;
+  font-size: 0.9rem;
+}
+
+/* Animações suaves */
+.fade-in {
+  animation: fadeIn 1s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
