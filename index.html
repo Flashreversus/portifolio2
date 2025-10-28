@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio do Flash ⚡</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-dark text-light">
+
+  <header class="container text-center py-5">
+    <img src="img/flash-avatar.png" alt="Avatar do Flash" class="rounded-circle shadow" width="150" height="150">
+    <h1 class="mt-3 fw-bold">Antônio “Flash” ⚡</h1>
+    <p class="lead">Futuro cientista — apaixonado por Física, Química e o universo.</p>
+    <p>Crio ideias, experiências e projetos que unem ciência e tecnologia de um jeito inovador.</p>
+    <h4 class="mt-4">Habilidades</h4>
+    <div>
+      <span class="badge bg-primary">HTML</span>
+      <span class="badge bg-primary">CSS</span>
+      <span class="badge bg-primary">JavaScript</span>
+      <span class="badge bg-info text-dark">Física</span>
+      <span class="badge bg-info text-dark">Química</span>
+      <span class="badge bg-warning text-dark">Cibersegurança</span>
+    </div>
+  </header>
+
+  <main class="container mt-5">
+    <h2 class="text-center mb-4">Meus Projetos</h2>
+    <div class="row g-4">
+      <!-- Projeto 1 -->
+      <div class="col-md-4">
+        <div class="card bg-secondary text-light h-100">
+          <img src="img/projeto-espaco.png" class="card-img-top" alt="Projeto de exploração espacial no Roblox">
+          <div class="card-body">
+            <h5 class="card-title">Explorador do Universo 🚀</h5>
+            <p class="card-text">Jogo em desenvolvimento no Roblox que combina exploração espacial e física realista.
+              O objetivo é viajar por galáxias, realizar entregas interplanetárias e estudar fenômenos cósmicos
+              com base em leis da física.</p>
+            <button class="btn btn-outline-light" data-bs-toggle="modal" data-bs-target="#modal1">Ver mais</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Projeto 2 -->
+      <div class="col-md-4">
+        <div class="card bg-secondary text-light h-100">
+          <img src="img/projeto-termodinamica.png" class="card-img-top" alt="Projeto sobre a Primeira Lei da Termodinâmica">
+          <div class="card-body">
+            <h5 class="card-title">Energia em Movimento 🔥</h5>
+            <p class="card-text">Uma simulação interativa sobre a Primeira Lei da Termodinâmica.
+              Mostra como energia se transforma — de calor em trabalho, e vice-versa — usando visualizações dinâmicas
+              e experimentos virtuais criados com JavaScript.</p>
+            <button class="btn btn-outline-light" data-bs-toggle="modal" data-bs-target="#modal2">Ver mais</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Projeto 3 -->
+      <div class="col-md-4">
+        <div class="card bg-secondary text-light h-100">
+          <img src="img/projeto-osint.png" class="card-img-top" alt="Painel de cibersegurança e OSINT">
+          <div class="card-body">
+            <h5 class="card-title">Vision OSINT 👁️‍🗨️</h5>
+            <p class="card-text">Painel de aprendizado interativo sobre investigação digital ética e OSINT.
+              Ensina a usar dados públicos de forma segura e responsável, conectando ciência, lógica e tecnologia.</p>
+            <button class="btn btn-outline-light" data-bs-toggle="modal" data-bs-target="#modal3">Ver mais</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Modal 1 -->
+  <div class="modal fade" id="modal1" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header border-secondary">
+          <h5 class="modal-title">Explorador do Universo 🚀</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <p>Um jogo criado no Roblox pelo Flash. Mistura simulação científica e exploração espacial.
+            O jogador precisa completar missões, entender leis físicas e administrar recursos energéticos no espaço.</p>
+          <img src="img/projeto-espaco.png" class="img-fluid rounded mt-3">
+        </div>
+        <div class="modal-footer">
+          <a href="#" class="btn btn-outline-info">Ver jogo</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 2 -->
+  <div class="modal fade" id="modal2" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header border-secondary">
+          <h5 class="modal-title">Energia em Movimento 🔥</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <p>Simulação interativa feita com HTML, CSS e JavaScript que mostra, de forma visual e intuitiva,
+            a Primeira Lei da Termodinâmica em ação. Ideal para alunos e curiosos que querem entender energia e calor
+            de um jeito divertido e prático.</p>
+          <img src="img/projeto-termodinamica.png" class="img-fluid rounded mt-3">
+        </div>
+        <div class="modal-footer">
+          <a href="#" class="btn btn-outline-info">Ver projeto</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 3 -->
+  <div class="modal fade" id="modal3" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header border-secondary">
+          <h5 class="modal-title">Vision OSINT 👁️‍🗨️</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <p>Um painel educativo feito para quem quer entender o mundo da cibersegurança e da investigação ética.
+            Apresenta ferramentas de OSINT e conceitos de privacidade, tudo explicado de forma simples e interativa.</p>
+          <img src="img/projeto-osint.png" class="img-fluid rounded mt-3">
+        </div>
+        <div class="modal-footer">
+          <a href="#" class="btn btn-outline-info">Ver painel</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="container text-center py-5 border-top border-secondary mt-5">
+    <h4>Entre em contato</h4>
+    <div class="my-3">
+      <a href="https://github.com/FlashAntony" target="_blank" class="text-light me-3"><i class="bi bi-github fs-3"></i></a>
+      <a href="#" class="text-light me-3"><i class="bi bi-instagram fs-3"></i></a>
+      <a href="#" class="text-light"><i class="bi bi-envelope fs-3"></i></a>
+    </div>
+    <p class="text-secondary mt-3">© 2025. Criado com 💡 e café por Flash ⚡</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
